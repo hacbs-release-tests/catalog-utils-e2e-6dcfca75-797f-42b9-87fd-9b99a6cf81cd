@@ -93,7 +93,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: extract-py-artifacts
-      image: quay.io/konflux-ci/release-service-utils@sha256:7a3a58a2151397d54b4480e272bd08810b2b924d8720532179c23c53533a195b
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:f9948dd6df76793a2140094c7732b1c7a098b09d5b68a956e6fc3b8cbc348634
       computeResources:
         limits:
           memory: 512Mi

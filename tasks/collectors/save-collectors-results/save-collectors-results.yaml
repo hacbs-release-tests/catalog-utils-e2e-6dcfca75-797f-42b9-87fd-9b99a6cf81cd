@@ -52,7 +52,7 @@ spec:
         readOnly: true
   steps:
     - name: save-collectors-results
-      image: quay.io/konflux-ci/release-service-utils@sha256:181f44598b24b24538a9745b96c1fc0f986aa3a12597a2414fd3243ef47eca22
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:f9948dd6df76793a2140094c7732b1c7a098b09d5b68a956e6fc3b8cbc348634
       script: |
         #!/usr/bin/env bash
         set -ex

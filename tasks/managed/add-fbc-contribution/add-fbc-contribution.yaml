@@ -156,7 +156,7 @@ spec:
         - name: orasOptions
           value: $(params.orasOptions)
     - name: add-fbc-contribution
-      image: quay.io/konflux-ci/release-service-utils@sha256:6d4dee971855fe55724c16b049e21a396287b53766ffd3fa984ee91895e9f099
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:f9948dd6df76793a2140094c7732b1c7a098b09d5b68a956e6fc3b8cbc348634
       computeResources:
         limits:
           memory: 512Mi

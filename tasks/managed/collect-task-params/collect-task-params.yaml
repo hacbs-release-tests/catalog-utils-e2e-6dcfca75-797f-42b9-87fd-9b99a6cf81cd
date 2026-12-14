@@ -124,7 +124,7 @@ spec:
         - name: caCertPath
           value: $(params.caCertPath)
     - name: collect-task-params
-      image: quay.io/konflux-ci/release-service-utils@sha256:ca926981d89c5a92a4c4d2c25cac777c4f726d87581fe95646b95a8bdd8bdb5a
+      image: quay.io/redhat-user-workloads-stage/konflux-release-service-tenant/release-service-utils@sha256:f9948dd6df76793a2140094c7732b1c7a098b09d5b68a956e6fc3b8cbc348634
       computeResources:
         limits:
           memory: 192Mi
